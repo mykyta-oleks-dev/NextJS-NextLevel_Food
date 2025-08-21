@@ -1,10 +1,10 @@
 import Link from 'next/link';
 
 const MealDetailsPage = async ({ params }) => {
-	const { id } = await params;
+	const { slug } = await params;
 	return (
 		<div>
-			<h1>Meal {id}</h1>
+			<h1>Meal {slug}</h1>
 			<p>
 				<Link href=".">Back to Meals</Link>
 			</p>
