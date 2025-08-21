@@ -3,12 +3,13 @@ import classes from './page.module.css';
 import parse from 'html-react-parser';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
+import { cache } from 'react';
 
 const fetchMeal = cache((slug) => getMeal(slug));
 
 const MealDetailsPage = async ({ params }) => {
 	const { slug } = await params;
-	const meal = fetchMeal(slug);
+	const meal = await fetchMeal(slug);
 
 	if (!meal) {
 		notFound();
