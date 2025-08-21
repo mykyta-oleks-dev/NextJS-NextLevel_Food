@@ -1,3 +1,6 @@
+'use client';
+
+import ImagePicker from '@/components/Meals/ImagePicker';
 import classes from './page.module.css';
 
 const MealSharePage = () => {
@@ -49,7 +52,7 @@ const MealSharePage = () => {
 							required
 						></textarea>
 					</p>
-					IMAGE PICKER
+					<ImagePicker />
 					<p className={classes.actions}>
 						<button type="submit">Share Meal</button>
 					</p>
