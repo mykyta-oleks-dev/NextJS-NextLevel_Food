@@ -2,6 +2,8 @@
 
 import ImagePicker from '@/components/Meals/ImagePicker';
 import classes from './page.module.css';
+import Form from 'next/form';
+import shareMealAction from './shareMealAction';
 
 const MealSharePage = () => {
 	return (
@@ -14,7 +16,7 @@ const MealSharePage = () => {
 				<p>Or any other meal you feel needs sharing!</p>
 			</header>
 			<main className={classes.main}>
-				<form className={classes.form}>
+				<Form className={classes.form} action={shareMealAction}>
 					<div className={classes.row}>
 						<p>
 							<label htmlFor="name">Your name</label>
@@ -52,11 +54,11 @@ const MealSharePage = () => {
 							required
 						></textarea>
 					</p>
-					<ImagePicker />
+					<ImagePicker label="Your image" name="image" />
 					<p className={classes.actions}>
 						<button type="submit">Share Meal</button>
 					</p>
-				</form>
+				</Form>
 			</main>
 		</div>
 	);
