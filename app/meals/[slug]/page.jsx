@@ -4,9 +4,11 @@ import parse from 'html-react-parser';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 
+const fetchMeal = cache((slug) => getMeal(slug));
+
 const MealDetailsPage = async ({ params }) => {
 	const { slug } = await params;
-	const meal = getMeal(slug);
+	const meal = fetchMeal(slug);
 
 	if (!meal) {
 		notFound();
@@ -37,5 +39,22 @@ const MealDetailsPage = async ({ params }) => {
 		</div>
 	);
 };
+
+export async function generateMetadata({ params }) {
+	const { slug } = await params;
+
+	const meal = await fetchMeal(slug);
+
+	if (!meal)
+		return {
+			title: 'NextLevel Food - Not Found',
+			description: 'The Meal is not found in our service',
+		};
+
+	return {
+		title: 'NextLevel Food - ' + meal.title,
+		description: `More informations on the Meal '${meal.title}'`,
+	};
+}
 
 export default MealDetailsPage;

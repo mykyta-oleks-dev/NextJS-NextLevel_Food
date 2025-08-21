@@ -34,4 +34,11 @@ async function Meals() {
 	return <MealsGrid meals={meals} />;
 }
 
+export const metadata = {
+	title: 'NextLevel Food - Meals',
+	description: 'Browse the selection of Meals, submitted by our users.',
+};
+
+export const dynamic = 'force-dynamic';
+
 export default MealsPage;

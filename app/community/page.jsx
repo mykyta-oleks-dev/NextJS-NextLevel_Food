@@ -43,4 +43,10 @@ const CommunityPage = () => {
 	);
 };
 
+export const metadata = {
+	title: 'NextLevel Food - Community',
+	description:
+		'Join the community of NextLevel Food and find new like-minded friends!',
+};
+
 export default CommunityPage;

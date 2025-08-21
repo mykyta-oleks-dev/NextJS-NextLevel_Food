@@ -18,4 +18,9 @@ const MealSharePage = () => {
 	);
 };
 
+export const metadata = {
+	title: 'NextLevel Food - Share the Meal',
+	description: 'Give us your own input and share the meal you think deserves to be shared.',
+};
+
 export default MealSharePage;
