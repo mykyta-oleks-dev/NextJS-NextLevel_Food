@@ -32,6 +32,7 @@ const ImagePicker = ({ label, name }) => {
 	return (
 		<div className={classes.picker}>
 			<label htmlFor={name}>{label}</label>
+			<p>On error or failed submit, you need to choose image again</p>
 			<div className={classes.controls}>
 				<div className={classes.preview}>
 					{!pickedImage && <p>No image picked yet.</p>}

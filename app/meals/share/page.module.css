@@ -29,6 +29,12 @@
 	max-width: 50rem;
 }
 
+.form div:has(> input),
+.form div:has(> textarea) {
+	margin-block-start: 1em;
+	margin-block-end: 1em;
+}
+
 .form label {
 	display: block;
 	margin-bottom: 0.5rem;
@@ -95,4 +101,11 @@
 	background: #ccc;
 	color: #979797;
 	cursor: not-allowed;
+}
+
+.error {
+	color: #f9572a;
+}
+p.error {
+	margin-top: 0;
 }
