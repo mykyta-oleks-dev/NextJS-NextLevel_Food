@@ -1,9 +1,8 @@
-'use client';
-
 import ImagePicker from '@/components/Meals/ImagePicker';
 import classes from './page.module.css';
 import Form from 'next/form';
 import shareMealAction from './shareMealAction';
+import Submit from '@/components/Submit';
 
 const MealSharePage = () => {
 	return (
@@ -56,7 +55,7 @@ const MealSharePage = () => {
 					</p>
 					<ImagePicker label="Your image" name="image" />
 					<p className={classes.actions}>
-						<button type="submit">Share Meal</button>
+						<Submit />
 					</p>
 				</Form>
 			</main>

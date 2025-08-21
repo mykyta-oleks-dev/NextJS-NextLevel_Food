@@ -1,3 +1,5 @@
+'use client';
+
 import { useRef, useState } from 'react';
 import classes from './ImagePicker.module.css';
 import Image from 'next/image';
