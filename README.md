@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Description
 
-## Getting Started
+This is a React application for managing public events. Manage data about the event you like or browse the list of events that there are with caching and smart data fetching!
 
-First, run the development server:
+## Technologies used
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+-   JavaScript - a high-level, multi-paradigm programming language.
+
+-   Node.JS - free, open-source, cross-platform JavaScript runtime environment.
+
+-   npm - package manager for the JavaScript programming language maintained by npm, Inc., a subsidiary of GitHub.
+
+-   React - a free and open-source front-end JavaScript library for building user interfaces.
+
+-   Next.JS - "The React Framework for the Web".
+
+-   SQLite - a free, light-weight and open-source relational database management system
+
+## Installation
+
+The project uses `npm` as the package manager.
+
+```shell
+$ npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Running the project
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Application requires database to be defined and populated, therefore before starting the application, run the script to prepare database
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To run the application in development mode:
 
-## Learn More
+```shell
+$ npm run dev:init_db
+```
 
-To learn more about Next.js, take a look at the following resources:
+```shell
+$ npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To build the project files:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```shell
+$ npm run build
+```
 
-## Deploy on Vercel
+Built project can be started with:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```shell
+$ npm start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Newly created meals are not able to display their images because of NextJS' caching. In order to fix it, migration to file hosting is needed.
+
+## Features
+
+-   Browse meals: Explore the meals published by the community.
+
+-	Get details on individual meals: Navigate to the meal you are interested in and explore how to cook it yourself.
+
+-   Share your own meal: Navigate to the page of sharing the meal and input information about the meal you want others to know
