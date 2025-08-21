@@ -1,14 +1,17 @@
 import Link from 'next/link';
 import styles from './page.module.css';
+import ImageSlideshow from '@/components/Images/Slideshow';
 
 export default function Home() {
 	return (
 		<div>
 			<header className={styles.header}>
-				<div className={styles.slideshow}></div>
+				<div className={styles.slideshow}>
+					<ImageSlideshow />
+				</div>
 				<div>
 					<div className={styles.hero}>
-						<h1>NexLevel Foodies</h1>
+						<h1>NextLevel Food for <br/>Next Level Foodies</h1>
 						<p>Paste & Share food from all over the world!</p>
 					</div>
 					<div className={styles.cta}>

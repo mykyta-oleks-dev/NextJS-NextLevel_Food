@@ -1,11 +1,9 @@
-'use client';
-
 import Image from 'next/image';
 import Link from 'next/link';
 import logo from '@/assets/logo.png';
 import styles from './Header.module.css';
-import { usePathname } from 'next/navigation';
 import HeaderBackground from './HeaderBackground';
+import NavLink from './NavLink';
 
 const links = [
 	{ href: '/meals', label: 'Browse Meals' },
@@ -13,9 +11,6 @@ const links = [
 ];
 
 const Header = () => {
-	const pathname = usePathname();
-	console.log(pathname);
-
 	return (
 		<header className={styles.header}>
 			<HeaderBackground />
@@ -28,14 +23,9 @@ const Header = () => {
 				<ul>
 					{links.map((l) => (
 						<li key={l.href}>
-							<Link
-								href={l.href}
-								className={
-									pathname === l.href ? styles.active : ''
-								}
-							>
+							<NavLink href={l.href} activeClass={styles.active}>
 								{l.label}
-							</Link>
+							</NavLink>
 						</li>
 					))}
 				</ul>
