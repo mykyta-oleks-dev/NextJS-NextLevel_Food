@@ -15,6 +15,6 @@ export default async function shareMealAction(fd) {
 
 	console.log(meal);
 
-	const res = await saveMeal(meal);
-	if (res) redirect('/meals');
+	await saveMeal(meal);
+	redirect('/meals');
 }
