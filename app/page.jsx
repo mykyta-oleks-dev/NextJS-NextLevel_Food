@@ -1,27 +1,27 @@
 import Link from 'next/link';
-import styles from './page.module.css';
+import classes from './page.module.css';
 import ImageSlideshow from '@/components/Images/Slideshow';
 
 export default function Home() {
 	return (
 		<div>
-			<header className={styles.header}>
-				<div className={styles.slideshow}>
+			<header className={classes.header}>
+				<div className={classes.slideshow}>
 					<ImageSlideshow />
 				</div>
 				<div>
-					<div className={styles.hero}>
+					<div className={classes.hero}>
 						<h1>NextLevel Food for <br/>Next Level Foodies</h1>
 						<p>Paste & Share food from all over the world!</p>
 					</div>
-					<div className={styles.cta}>
+					<div className={classes.cta}>
 						<Link href="/meals">Explore our meals</Link>
 						<Link href="/community">Join our community</Link>
 					</div>
 				</div>
 			</header>
 			<main>
-				<section className={styles.section}>
+				<section className={classes.section}>
 					<h2>How it works</h2>
 					<p>
 						NextLevel Food is a platform for foodies to share their
@@ -35,7 +35,7 @@ export default function Home() {
 					</p>
 				</section>
 
-				<section className={styles.section}>
+				<section className={classes.section}>
 					<h2>Why NextLevel Food?</h2>
 					<p>
 						NextLevel Food is a platform for foodies to share their
